@@ -9,7 +9,7 @@ La cara redonda, los ojos ovalados de dos reflejos, las cejas anchas y la gorra 
 En las [vistas de cuerpo entero](modelo.png), la manga nace en el lateral de la sudadera. El hombro queda redondeado y separado de la mandíbula.
 
 ## Libertad
-Mover la mirada, las cejas y la boca según la intención. El anclaje del hombro se conserva al cambiar la postura. La longitud del brazo en movimiento se revisa por separado.
+Mover la mirada, las cejas y la boca según la intención. Conservar el anclaje del hombro y la proporción del brazo al cambiar la postura. Véanse la [lámina aprobada](../actuacion/plano/SYNR_01_lamina.png) y el [alcance en movimiento](../actuacion/GUIA.md).
 
 ## Uso
 Ejecuta `python dibujo.py` desde esta carpeta con Python 3.11.12, resvg-py 0.5.0 y Pillow 13.0.0 para regenerar la muestra. En [dibujo.py](dibujo.py), `retrato(g)` admite 0 para frente, ±1 para tres cuartos y 2 para perfil derecho. `rasgos` separa mejillas, ojos, cejas y boca. Para el ojo entrecerrado, pasa el dibujo del párpado en `dibujar_ojo`.

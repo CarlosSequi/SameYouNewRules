@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="mcCuero" x2="95%" y2="65%">
+      <stop stop-color="#D47C43"/>
+      <stop offset="1" stop-color="#BD5D35"/>
+    </linearGradient>
+    <linearGradient id="mcLaton" x2="20%" y2="100%">
+      <stop stop-color="#FFDD80"/>
+      <stop offset="1" stop-color="#E9A43A"/>
+    </linearGradient>
+    <g id="mcAnclaje" stroke="#311A40" stroke-width="8">
+      <path fill="url(#mcLaton)" d="M266 842v-20q0-9 10-9h45q10 0 10 9v20Z"/>
+      <path fill="#C77B2F" stroke="none" d="M270 831h43q10 0 10-13 4 0 4 6v14h-57Z"/>
+      <path fill="none" stroke="#FFEBAB" stroke-width="4" d="M275 822h22"/>
+    </g>
+    <g id="mcCierre" stroke="#311A40" stroke-width="7">
+      <path fill="#71303A" opacity=".5" stroke="none" d="M168 921h80v92q0 12-13 12h-54q-13 0-13-12Z"/>
+      <rect x="162" y="907" width="80" height="103" rx="13" fill="#CE8031"/>
+      <rect x="166" y="911" width="66" height="90" rx="9" stroke="none" fill="url(#mcLaton)"/>
+      <path d="M173 925q0-7 8-7h25" fill="none" stroke="#FFF0AD" stroke-width="5"/>
+      <path d="M162 951h80" fill="none"/>
+      <rect x="179" y="935" width="46" height="33" rx="8" fill="#EFA843"/>
+      <path d="M183 949v-6q0-4 5-4h28q5 0 5 4v6Z" fill="#FFE18C" stroke="none"/>
+      <path d="M202 984v6" stroke-width="7"/>
+      <circle cx="202" cy="983" r="6" fill="#311A40" stroke="none"/>
+    </g>
+  </defs>
+  <g stroke="#311A40" stroke-linejoin="round" stroke-linecap="round">
+    <g id="mcAsa">
+      <path fill="#804036" stroke-width="10" d="M279 829v-61q0-55 56-55h132q56 0 56 55v61h-39v-56q0-21-22-21H340q-22 0-22 21v56Z"/>
+      <path fill="#B45936" stroke="none" d="M284 819v-51q0-50 51-50h132q28 0 40 16H338q-40 0-40 41v44Z"/>
+      <path fill="none" stroke="#EE9756" stroke-width="6" d="M291 766q1-41 43-41h53"/>
+      <use href="#mcAnclaje"/>
+      <use href="#mcAnclaje" transform="translate(205 0)"/>
+    </g>
+    <g id="mcCuerpo" stroke-width="10">
+      <path fill="#8D4033" d="M65 1095V895q0-58 58-58h556q58 0 58 58v200Z"/>
+      <path fill="#B35A36" stroke="none" d="M70 1095V957h626v138Z"/>
+      <path fill="#8D4033" stroke="none" d="M70 952h649v28H128q-45 0-58-15Z"/>
+      <path fill="#A14932" d="M65 919v-24q0-58 58-58h556q58 0 58 58v24q0 34-36 34H101q-36 0-36-34Z"/>
+      <path fill="url(#mcCuero)" stroke="none" d="M70 919v-24q0-53 53-53h534q39 0 39 48v58H101q-31 0-31-29Z"/>
+      <path fill="#E68B4A" stroke="none" d="M70 898q0-56 53-56h552q41 0 52 33-15-13-56-13H126q-45 0-56 36Z"/>
+      <path fill="none" stroke="#FFBB6D" stroke-width="7" d="M82 877q9-28 43-28h142"/>
+      <path fill="none" stroke="#F0A164" stroke-width="3.5" stroke-dasharray="9 10" d="M83 904v13q0 17 20 17h596q19 0 19-17v-13"/>
+      <path fill="none" stroke="#723039" stroke-width="5" d="M700 1093V957m0-9v-53q0-18-8-29"/>
+      <path fill="none" stroke="#DB7943" stroke-width="5" d="M84 974v122"/>
+    </g>
+    <g id="mcCierres">
+      <use href="#mcCierre"/>
+      <use href="#mcCierre" transform="translate(398 0)"/>
+    </g>
+  </g>
+</svg>
