@@ -1,7 +1,7 @@
 # Estado de dirección
 
 **Prueba activa** · [01 · Identidad y actuación](pruebas/01.md)  
-**Próxima entrega** · Revisar el borde superior de los ojos entrecerrados y la unión de las mangas con los hombros en el mismo plano.
+**Próxima entrega** · Revisar el alcance del brazo en el mismo plano.
 
 **Aprobaciones artísticas** · Parciales. El plató sigue siendo material auxiliar.
 
@@ -16,5 +16,6 @@
 ## Decisiones vigentes
 
 - 2026-12-23 · [Identidad](biblioteca/identidad/GUIA.md) · Se conservan las [vistas del rostro](biblioteca/identidad/vistas.png), las proporciones, la ropa y los puños asimétricos. La unión de las mangas queda abierta.
-- 2026-12-23 · [Expresión](biblioteca/expresion/GUIA.md) · Se conservan la dirección de la mirada, las cejas, la boca y el parpadeo de las [poses](biblioteca/expresion/gestos.png). Queda pendiente el trazo sobre los ojos entrecerrados.
+- 2026-12-23 · [Expresión](biblioteca/expresion/GUIA.md) · Se conservan la dirección de la mirada, las cejas, la boca y el parpadeo de las [poses](biblioteca/expresion/gestos.png).
 - 2026-12-23 · [Actuación](biblioteca/actuacion/GUIA.md) · Se conserva el ritmo del giro, la pausa y el saludo, con las [poses del guante](biblioteca/actuacion/mano.png). El maletín pertenece al ejemplo.
+- 2026-12-23 · [Pestaña](biblioteca/expresion/pestanas.png) · En los personajes, el trazo violeta toca la parte superior de la pupila y sobresale por ambos lados cuando entrecierran los ojos. Desaparece al abrirlos por completo.
