@@ -1,0 +1,14 @@
+/local/
+/renders/
+/cache/
+/referencias_privadas/
+.DS_Store
+__pycache__/
+*.pyc
+*.blend[0-9]*
+*.blend@
+*.tmp
+.env
+.env.*
+!.env.example
+/SYNR_Inicio.zip
