@@ -1,10 +1,10 @@
 # Estado de dirección
 
-**Prueba activa** · [05 · ¿Sigue siendo el canal al cambiarlo todo?](pruebas/05.md)
+**Pruebas 01–05 cerradas** · [Biblioteca, procedimiento y tiempos](biblioteca/README.md)
 
-**Próxima entrega** · Prueba 05 v04. Mostrar One Little Star completo, con la carrera y el muelle aprobados, la cabina y la bahía en 3D y el reparto en 2D.
+**Siguiente paso recomendado** · Piloto de 2–3 minutos, pendiente de encargo. Elegir las voces antes de cerrar la sincronización de los diálogos.
 
-**Aprobaciones artísticas** · Carlos aprobó la 01 v03, la 02 v02 y la 03 v01 con el montaje B, el reparto y los dos ambientes. La 04 v01 está aprobada con voces provisionales. En la 05 v01 Carlos confirma la identidad del canal y aprueba el aspecto, el habla, el comportamiento y el movimiento de los personajes. La elección de voces sigue abierta.
+**Aprobaciones artísticas** · Carlos aprobó la 01 v03, la 02 v02 y la 03 v01 con el montaje B, el reparto y los dos ambientes. También aprobó la 04 v01 y la 05 v04 como dos episodios distintos del mismo canal. Las voces de ambas piezas siguen siendo provisionales.
 
 | Prueba | Aspectos que pueden aprobarse por separado | Estado |
 | --- | --- | --- |
@@ -12,7 +12,7 @@
 | [02](pruebas/02.md) | Desplazamiento, peso y contacto | Aprobada · [Plano](biblioteca/movimiento/plano/SYNR_02.mp4) · [Agarre](biblioteca/contacto/SYNR_02_agarre.mp4) · [Blender](biblioteca/movimiento/plano/SYNR_02.blend) |
 | [03](pruebas/03.md) | Reparto, mundo, luz y cámara | Aprobada · [B](biblioteca/camara/SYNR_03_dirigida.mp4) · [Lámina](biblioteca/camara/SYNR_03_lamina.png) |
 | [04](pruebas/04.md) | Guion, voz, ritmo, sonido y acabado | Aprobada con voces provisionales · [Lost and Found](biblioteca/acabado/SYNR_04.mp4) |
-| [05](pruebas/05.md) | Reutilización y consistencia en otra historia | Parcial · [Reparto 2D](biblioteca/personajes05/Reparto.png) · [Interpretación](biblioteca/personajes05/Dialogo.mp4) · [Integración en el muelle 3D](biblioteca/muelle/Muelle.mp4) · [Carrera](biblioteca/carrera/SYNR_05_v03_carrera.mp4) |
+| [05](pruebas/05.md) | Reutilización y consistencia en otra historia | Aprobada con voces provisionales · [One Little Star](biblioteca/episodio05/SYNR_05_v04_One_Little_Star.mp4) · [Comparativa](biblioteca/episodio05/Comparacion_04_05.png) · [Montaje](biblioteca/episodio05/Montaje.blend) |
 
 ## Criterio vigente de rodaje
 
@@ -39,3 +39,4 @@ Desde la revisión de la 05, todos los planos se ruedan en un escenario tridimen
 - 2026-12-24 · [Personajes 2D](biblioteca/personajes05/GUIA.md) · Se conserva la actuación de los seis personajes y la sincronización de las réplicas de One Little Star. La aprobación no incluye el entorno, los objetos ni la cámara de la 05 v01.
 - 2026-12-24 · [Integración en el muelle](biblioteca/muelle/GUIA.md) · Carlos aprueba cómo se integran los personajes 2D con el escenario, los objetos y la cámara 3D de la 05 v02.
 - 2026-12-24 · [Carrera en profundidad](biblioteca/carrera/GUIA.md) · Carlos aprueba la 05 v03. La zapatilla permanece en su marca del suelo mientras carga el peso. Se ajusta la zancada al avance, incluida la frenada. Esta toma usa cuatro pasos por segundo.
+- 2026-12-24 · [One Little Star](biblioteca/episodio05/GUIA.md) · Carlos aprueba la 05 v04 completa. El cambio de historia, tono, secundarios y espacios conserva la identidad del canal. Se mantienen los personajes 2D en escenarios, objetos y cámaras 3D. Las voces de narrador, protagonista y hermana quedan provisionales.
