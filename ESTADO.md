@@ -2,9 +2,9 @@
 
 **Prueba activa** · [05 · ¿Sigue siendo el canal al cambiarlo todo?](pruebas/05.md)
 
-**Próxima entrega** · Segunda historia, comparación visual y coste medido de reutilización desde una copia limpia.
+**Próxima entrega** · Prueba 05 v02. Revisar únicamente el entorno, los objetos y la cámara de One Little Star en un plató 3D con actores 2D.
 
-**Aprobaciones artísticas** · Carlos aprobó la 01 v03, la 02 v02 y la 03 v01 con el montaje B, el reparto y los dos ambientes. La 04 v01 está aprobada con voces provisionales. El plató sigue siendo material auxiliar.
+**Aprobaciones artísticas** · Carlos aprobó la 01 v03, la 02 v02 y la 03 v01 con el montaje B, el reparto y los dos ambientes. La 04 v01 está aprobada con voces provisionales. En la 05 v01 Carlos confirma la identidad del canal y aprueba el aspecto, el habla, el comportamiento y el movimiento de los personajes. La elección de voces sigue abierta.
 
 | Prueba | Aspectos que pueden aprobarse por separado | Estado |
 | --- | --- | --- |
@@ -12,7 +12,11 @@
 | [02](pruebas/02.md) | Desplazamiento, peso y contacto | Aprobada · [Plano](biblioteca/movimiento/plano/SYNR_02.mp4) · [Agarre](biblioteca/contacto/SYNR_02_agarre.mp4) · [Blender](biblioteca/movimiento/plano/SYNR_02.blend) |
 | [03](pruebas/03.md) | Reparto, mundo, luz y cámara | Aprobada · [B](biblioteca/camara/SYNR_03_dirigida.mp4) · [Lámina](biblioteca/camara/SYNR_03_lamina.png) |
 | [04](pruebas/04.md) | Guion, voz, ritmo, sonido y acabado | Aprobada con voces provisionales · [Lost and Found](biblioteca/acabado/SYNR_04.mp4) |
-| [05](pruebas/05.md) | Reutilización y consistencia en otra historia | En curso |
+| [05](pruebas/05.md) | Reutilización y consistencia en otra historia | Parcial · [Reparto 2D](biblioteca/personajes05/Reparto.png) · [Interpretación](biblioteca/personajes05/Dialogo.mp4) · Entornos y cámara en revisión |
+
+## Criterio vigente de rodaje
+
+Desde la revisión de la 05, todos los planos se ruedan en un escenario tridimensional con cámara, entorno y objetos en 3D. Los personajes conservan su dibujo y animación 2D. Las muestras anteriores siguen documentando decisiones de actuación, luz y montaje. Sus decorados planos y los reencuadres sobre esos dibujos dejan de ser el método de rodaje.
 
 ## Decisiones vigentes
 
@@ -32,3 +36,4 @@
 - 2026-12-24 · [Sonido](biblioteca/sonido/GUIA.md) · Se aprueban la mezcla, la música de entrada y la relación de ambiente, contactos y señales de la regla.
 - 2026-12-24 · [Montaje](biblioteca/montaje/GUIA.md) · Se aprueban la alternancia de miradas, el seguimiento y las pausas de esta escena.
 - 2026-12-24 · [Acabado](biblioteca/acabado/GUIA.md) · Se conservan los planos sin rótulos, la luz y la continuidad del recorrido del objeto.
+- 2026-12-24 · [Personajes 2D](biblioteca/personajes05/GUIA.md) · Se conserva la actuación de los seis personajes y la sincronización de las réplicas de One Little Star. La aprobación no incluye el entorno, los objetos ni la cámara de la 05 v01.
