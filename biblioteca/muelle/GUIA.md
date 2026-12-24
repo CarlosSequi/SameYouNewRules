@@ -7,7 +7,7 @@ En [el muelle](Muelle.mp4), las dos primeras respuestas al aplauso dan paso al g
 Los [personajes](../personajes05/GUIA.md) se dibujan en 2D. La cámara, el entorno y los objetos se construyen en 3D. Las láminas verticales giran hacia la cámara, se ocultan entre sí según la profundidad y proyectan el apoyo sobre el suelo. La luz de las estrellas alcanza las tablas.
 
 ## Libertad
-Cambia la posición de los actores, la óptica y la iluminación según la escena. El recorrido de cámara de la llegada se conserva en `camara(f)` para F221–309 del episodio. La muestra y el editable excluyen la carrera pendiente de revisión.
+Cambia la posición de los actores, la óptica y la iluminación según la escena. El recorrido de cámara de la llegada se conserva en `camara(f)` para F221–309 del episodio. La [carrera aprobada](../carrera/GUIA.md) se guarda por separado.
 
 ## Uso
 [Actores y cámara](actores.py) sitúa las [celdas](elenco.py) en el [muelle](muelle.py). La [caseta y el pueblo](pueblo.py), el [mar y las luces](noche.py) y las [estrellas](luz.py) comparten las [formas 3D](arte.py). El [proyecto de Blender](toma.py) abarca F090–343 de la prueba, equivalentes a F511–764 del episodio. La [mezcla de referencia](Muelle.wav) comienza en F090. Las voces siguen siendo provisionales.

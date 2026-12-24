@@ -10,7 +10,7 @@ Carlos aprobó el aspecto, la interpretación, el habla y el movimiento de los p
 Adapta los apoyos y las manos al nuevo contacto. La capucha, el broche y los cuatro vecinos pertenecen a este relato. El fondo neutro y los encuadres fijos de estas muestras solo aíslan la actuación.
 
 ## Uso
-[figuras.py](figuras.py) da el cuerpo del protagonista con `heroe(f)[0]` y los vecinos con `local(j,f,signo)[0]` en fragmentos SVG, con el suelo en y = 818. Para F221–309, `corredor(f)` devuelve el dibujo sin sombra centrado sobre el suelo en (0, 0) y la escala aparente del avance. Conserva el salto y la frenada. [hermana.py](hermana.py) separa cuerpo y guantes con `capas(f, voz(f))` para intercalar geometría 3D. Las manos se muestran vacías en la muestra.
+[figuras.py](figuras.py) da el cuerpo del protagonista con `heroe(f)[0]` y los vecinos con `local(j,f,signo)[0]` en fragmentos SVG, con el suelo en y = 818. Para F221–309 usa la [carrera v03](../carrera/GUIA.md), con cada pie separado del torso y fijado al escenario durante el apoyo. [hermana.py](hermana.py) separa cuerpo y guantes con `capas(f, voz(f))` para intercalar geometría 3D. Las manos se muestran vacías en la muestra.
 
 El [guion de réplicas](guion.py) y las pistas locales de [hermana](audio/hermana.wav) y [protagonista](audio/protagonista.wav) usan los tiempos de One Little Star, 24 fps desde F001 y 1000 muestras por fotograma. Los timbres de prueba proceden de Kokoro v1.0. [muestra.py](muestra.py) recorta estas tomas sin volver a sintetizarlas.
 

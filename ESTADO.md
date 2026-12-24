@@ -2,7 +2,7 @@
 
 **Prueba activa** · [05 · ¿Sigue siendo el canal al cambiarlo todo?](pruebas/05.md)
 
-**Próxima entrega** · Prueba 05 v03. Mostrar solo la carrera de One Little Star. Ajustar la relación entre las pisadas y el avance sobre el muelle.
+**Próxima entrega** · Prueba 05 v04. Mostrar One Little Star completo, con la carrera y el muelle aprobados, la cabina y la bahía en 3D y el reparto en 2D.
 
 **Aprobaciones artísticas** · Carlos aprobó la 01 v03, la 02 v02 y la 03 v01 con el montaje B, el reparto y los dos ambientes. La 04 v01 está aprobada con voces provisionales. En la 05 v01 Carlos confirma la identidad del canal y aprueba el aspecto, el habla, el comportamiento y el movimiento de los personajes. La elección de voces sigue abierta.
 
@@ -12,7 +12,7 @@
 | [02](pruebas/02.md) | Desplazamiento, peso y contacto | Aprobada · [Plano](biblioteca/movimiento/plano/SYNR_02.mp4) · [Agarre](biblioteca/contacto/SYNR_02_agarre.mp4) · [Blender](biblioteca/movimiento/plano/SYNR_02.blend) |
 | [03](pruebas/03.md) | Reparto, mundo, luz y cámara | Aprobada · [B](biblioteca/camara/SYNR_03_dirigida.mp4) · [Lámina](biblioteca/camara/SYNR_03_lamina.png) |
 | [04](pruebas/04.md) | Guion, voz, ritmo, sonido y acabado | Aprobada con voces provisionales · [Lost and Found](biblioteca/acabado/SYNR_04.mp4) |
-| [05](pruebas/05.md) | Reutilización y consistencia en otra historia | Parcial · [Reparto 2D](biblioteca/personajes05/Reparto.png) · [Interpretación](biblioteca/personajes05/Dialogo.mp4) · [Integración en el muelle 3D](biblioteca/muelle/Muelle.mp4) · Carrera en revisión |
+| [05](pruebas/05.md) | Reutilización y consistencia en otra historia | Parcial · [Reparto 2D](biblioteca/personajes05/Reparto.png) · [Interpretación](biblioteca/personajes05/Dialogo.mp4) · [Integración en el muelle 3D](biblioteca/muelle/Muelle.mp4) · [Carrera](biblioteca/carrera/SYNR_05_v03_carrera.mp4) |
 
 ## Criterio vigente de rodaje
 
@@ -37,4 +37,5 @@ Desde la revisión de la 05, todos los planos se ruedan en un escenario tridimen
 - 2026-12-24 · [Montaje](biblioteca/montaje/GUIA.md) · Se aprueban la alternancia de miradas, el seguimiento y las pausas de esta escena.
 - 2026-12-24 · [Acabado](biblioteca/acabado/GUIA.md) · Se conservan los planos sin rótulos, la luz y la continuidad del recorrido del objeto.
 - 2026-12-24 · [Personajes 2D](biblioteca/personajes05/GUIA.md) · Se conserva la actuación de los seis personajes y la sincronización de las réplicas de One Little Star. La aprobación no incluye el entorno, los objetos ni la cámara de la 05 v01.
-- 2026-12-24 · [Integración en el muelle](biblioteca/muelle/GUIA.md) · Carlos aprueba cómo se integran los personajes 2D con el escenario, los objetos y la cámara 3D de la 05 v02. Se conserva el rodaje del muelle. Queda por corregir el deslizamiento de las zapatillas durante la carrera.
+- 2026-12-24 · [Integración en el muelle](biblioteca/muelle/GUIA.md) · Carlos aprueba cómo se integran los personajes 2D con el escenario, los objetos y la cámara 3D de la 05 v02.
+- 2026-12-24 · [Carrera en profundidad](biblioteca/carrera/GUIA.md) · Carlos aprueba la 05 v03. La zapatilla permanece en su marca del suelo mientras carga el peso. Se ajusta la zancada al avance, incluida la frenada. Esta toma usa cuatro pasos por segundo.
